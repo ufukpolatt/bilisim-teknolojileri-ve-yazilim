@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Bilişim Teknolojileri ve Yazılım</title>
+<meta name="claude:search" content="6. sınıf bilişim teknolojileri dersi için sınav hazırlık ve süreç değerlendirme sitesi. Öğrenci video düzenleme, video geliştirme, iletişim teknolojileri ve bilişim etiği konularını çalışır, etkileşimli alıştırmalar yapar, kısa testle eksiğini görür ve yazılı provası yapar. Kırmızı zeminli, video kurgu ekranı görünümünde renkli bir sayfa.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1518);--ink:light-dark(#26191c,#f8ecea);--mut:light-dark(#6a565a,#c4b0b2);--line:light-dark(#dccfcd,#4b3c41);--card:light-dark(#fff,#261e22);--soft:light-dark(#fdeeea,#2f2227);--ok:light-dark(#11693c,#7fdba6);--okb:light-dark(#dcf5e6,#173626);--no:light-dark(#a8261a,#ffa79b);--nob:light-dark(#fde3df,#452019);--red:#d23a22;--teal:#0d7474;--blue:#2a5bc7;--must:#f4bd3a;--t:var(--red);--tt:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",sans-serif;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5vw,52px);font-weight:800}h2{font-size:clamp(27px,3.4vw,36px)}h3{font-size:22px}p{margin:0}
+.in{max-width:1120px;margin:auto}.band{padding:clamp(28px,4.5vw,56px) max(5vw,16px)}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:46px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}[hidden]{display:none!important}
+.b{border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:800;padding:10px 20px}.b.s{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.b:disabled{opacity:.45;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:10px}nav a[aria-current]{background:var(--ink);color:var(--bg)}
+</style>
+<nav aria-label="Bölümler" id="nav"><a href="#basla">Başla</a><a href="#video-programi">Video programı</a><a href="#video-gelistirme">Video geliştirme</a><a href="#iletisim">İletişim</a><a href="#bilisim-etigi">Bilişim etiği</a><a href="#kendini-dene">Kendini dene</a></nav>
+
+<main>
+<section id="v-home">
+<style>
+.hero{background:var(--red);color:#fff;padding-bottom:0}.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,52px);align-items:center}
+.hero p{font-size:19px;margin:14px 0 20px;max-width:34em}.day{display:inline-block;background:var(--must);color:#26191c;font-weight:800;border-radius:10px;padding:7px 14px}
+.hero svg{display:block;width:100%;height:auto}
+.tl{background:#26191c;color:#fff;margin:clamp(20px,3vw,34px) calc(-1*max(5vw,16px)) 0;padding:14px max(5vw,16px) 26px}
+.rul{display:flex;justify-content:space-between;font-size:14px;color:#d9c6c4;margin-bottom:8px}
+.clips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.clip{--c:var(--red);background:var(--c);color:#fff;text-decoration:none;border-radius:10px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px;min-height:132px;justify-content:space-between;border:2px solid #ffffff40}
+.clip:hover{border-color:#fff}.clip b{font:700 21px/1.12 "Baloo 2",sans-serif}.clip small{font-size:14px;font-weight:700}.clip i{display:block;height:9px;border-radius:9px;background:#0000004d;overflow:hidden}.clip i u{display:block;height:100%;background:#fff;width:0}
+.must{color:#26191c!important}.must i u{background:#26191c}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}.how h3{margin-bottom:6px}
+.try{background:var(--must);color:#26191c}.try .in{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}.try a{background:#26191c;color:#fff;text-decoration:none;font-weight:800;border-radius:12px;padding:13px 22px}.try p{max-width:36em;margin-top:6px}
+@media(max-width:760px){.hg,.how{grid-template-columns:minmax(0,1fr)}.clips{grid-template-columns:repeat(2,minmax(0,1fr))}.hero svg{max-width:440px;margin:auto}}
+</style>
+<div class="band hero"><div class="hg in"><div>
+<h1>Bilişim Teknolojileri ve Yazılım</h1>
+<p>Dört konuyu öğren, alıştırmaları yap, sonra kendini dene. Not yok, süre yok. Çalışma planı senin sorumluluğunda.</p>
+<span class="day" id="day">Sınav: 6 Ocak Çarşamba</span></div>
+<svg viewBox="0 0 640 380" role="img" aria-label="Ekranında el sallayan bir robot sunucu olan video düzenleme monitörü">
+<ellipse cx="320" cy="362" rx="230" ry="14" fill="#a92b17"/><path d="M270 318h100l16 40H254z" fill="#3b2a2e"/><path d="M330 318h40l16 40h-40z" fill="#26191c"/>
+<rect x="60" y="10" width="520" height="312" rx="22" fill="#26191c"/><path d="M82 10h476a22 22 0 0 1 22 22v4H60v-4a22 22 0 0 1 22-22z" fill="#4a363b"/>
+<clipPath id="sc"><rect x="78" y="46" width="484" height="222" rx="8"/></clipPath>
+<g clip-path="url(#sc)"><rect x="78" y="46" width="484" height="222" fill="#bfe9e2"/><circle cx="142" cy="98" r="30" fill="#f4bd3a"/><path d="M78 190q90-70 190-10t294-40v130H78z" fill="#7fcdbf"/><path d="M78 232q150-60 260-14t224-16v70H78z" fill="#2f9c8d"/>
+<g transform="translate(0 16)"><path d="M396 168q34-14 38-58" stroke="#26191c" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="434" cy="100" r="15" fill="#f4bd3a"/><path d="M244 178q-28 18-30 52" stroke="#26191c" stroke-width="16" fill="none" stroke-linecap="round"/>
+<rect x="244" y="156" width="152" height="130" rx="26" fill="#2a5bc7"/><path d="M340 156h30a26 26 0 0 1 26 26v104h-56z" fill="#1f479f"/><path d="M290 192l44 22-44 22z" fill="#fff"/>
+<rect x="250" y="66" width="140" height="92" rx="30" fill="#fff"/><path d="M352 66h8a30 30 0 0 1 30 30v32a30 30 0 0 1-30 30h-8z" fill="#e3dcdb"/><rect x="268" y="84" width="104" height="50" rx="22" fill="#26191c"/><circle cx="298" cy="108" r="9" fill="#7ff0dc"/><circle cx="342" cy="108" r="9" fill="#7ff0dc"/><path d="M306 120q14 11 28 0" stroke="#7ff0dc" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M250 112V96a70 60 0 0 1 140 0v16" stroke="#d23a22" stroke-width="10" fill="none"/><rect x="236" y="96" width="22" height="38" rx="10" fill="#d23a22"/><rect x="382" y="96" width="22" height="38" rx="10" fill="#d23a22"/></g></g>
+<path d="M292 284v22l20-11z" fill="#fff"/><rect x="326" y="284" width="6" height="22" fill="#fff"/><rect x="338" y="284" width="6" height="22" fill="#fff"/><rect x="92" y="292" width="180" height="6" rx="3" fill="#6b5359"/><rect x="92" y="292" width="96" height="6" rx="3" fill="#f4bd3a"/><rect x="372" y="292" width="180" height="6" rx="3" fill="#6b5359"/></svg></div>
+<div class="tl"><div class="in"><div class="rul"><span>Bir konuya dokunup başla</span><span id="tot"></span></div><div class="clips" id="clips"></div></div></div></div>
+<div class="band"><div class="how in"><div><h3>Öğren</h3><p>Her konunun başında kısa bir özet var. Önce onu oku.</p></div><div><h3>Alıştırma yap</h3><p>Yanlış yaparsan açıklamayı oku ve yeniden dene. İstediğin kadar tekrar edebilirsin.</p></div><div><h3>Eksiğini bul</h3><p>“Kendini dene” bölümü hangi konuyu tekrar etmen gerektiğini gösterir.</p></div></div></div>
+<div class="band try"><div class="in"><div><h2>Sınavdan önce kendini dene</h2><p>12 karışık soru ve 4 yazılı provası. Sonucu yalnızca sen görürsün.</p></div><a href="#kendini-dene">Kendini dene</a></div></div>
+</section>
+
+<style>
+.top{background:var(--t);color:var(--tt)}.top p{font-size:19px;margin-top:8px;max-width:40em}
+.learn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 40px;margin:18px 0 0}.learn div{border-top:2px solid var(--line);padding:12px 0}.learn dt{font:700 20px/1.2 "Baloo 2",sans-serif}.learn dd{margin:3px 0 0}
+.tip{background:var(--soft);border-radius:14px;padding:16px 20px;margin-top:20px}
+.act{padding-block:clamp(26px,4vw,44px)}.act:nth-of-type(odd){background:var(--soft)}.act>.in>p{margin:6px 0 18px;max-width:44em}
+.box{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,28px)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.q{font-size:20px;font-weight:700;line-height:1.4;margin:6px 0 16px}.cnt{font-size:15px;color:var(--mut);font-weight:700}
+.sl{font-weight:800;margin:14px 0 8px}.ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.op{border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:11px 15px;text-align:start;font-weight:700}.op:hover:not(:disabled){border-color:var(--ink)}.op:disabled{cursor:default}.op.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}.op.no{background:var(--nob);border-color:var(--no);color:var(--no);text-decoration:line-through}.op.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fb{margin-top:14px;min-height:26px}.fb p{border-radius:12px;padding:12px 16px;font-weight:600}.fb .g{background:var(--okb);color:var(--ok)}.fb .r{background:var(--nob);color:var(--no)}.fb .b{margin-top:12px}
+.ed{display:grid;grid-template-columns:72px minmax(0,3fr) minmax(0,2fr);gap:6px;background:#26191c;border-radius:14px;padding:8px;margin-bottom:14px}.ed button{border:3px solid transparent;border-radius:9px;background:#4a363b;padding:6px;min-height:44px;overflow:hidden;color:#fff}.ed button:hover{border-color:var(--must)}.ed button.ok{border-color:#7fdba6}.ed button.no{border-color:#ff8d7d}.ed svg{width:100%;height:100%;display:block}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 14px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px;background:var(--bg)}.sc .b{padding:4px 14px;min-width:46px}.sc span{font-weight:800;min-width:58px;text-align:center;font-variant-numeric:tabular-nums}
+.bar{display:flex;gap:3px;height:52px;margin:14px 0;background:#26191c;border-radius:10px;padding:5px}.bar i{border-radius:6px;background:var(--t);color:var(--tt);font:700 15px/42px "Nunito Sans";text-align:center;overflow:hidden}
+.msg{max-width:560px;display:grid;gap:8px;margin-bottom:12px}.sw{height:20px;border-radius:20px;background:var(--line);overflow:hidden;margin:16px 0 8px}.sw i{display:block;height:100%;background:var(--no);transition:width .3s}
+textarea{width:100%;min-height:104px;border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);font-size:17px;margin-bottom:10px}.smp{border-top:2px solid var(--line);margin-top:16px;padding-top:14px}.smp label{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:600}.smp input{width:22px;height:22px;flex:none;accent-color:var(--ok)}
+.res{display:grid;gap:14px;margin:16px 0}.res div{display:grid;grid-template-columns:minmax(0,11em) minmax(60px,1fr) auto;gap:6px 14px;align-items:center;font-weight:700}.res i{height:18px;background:var(--line);border-radius:18px;overflow:hidden}.res u{display:block;height:100%;background:var(--ok)}.res a{color:var(--ink);padding:10px 0}
+.nx{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}.nx a{color:var(--ink);font-weight:800;padding:10px 0}
+@media(max-width:600px){.sc{grid-template-columns:minmax(0,1fr)}.ed{grid-template-columns:50px minmax(0,3fr) minmax(0,2fr)}.res div{grid-template-columns:minmax(0,1fr) auto}.res i{grid-column:1/-1;grid-row:2}}
+</style>
+<section id="v-topic" hidden></section>
+</main>
+<footer class="band"><div class="in row" style="justify-content:space-between"><span class="cnt">6. sınıf Bilişim Teknolojileri ve Yazılım, 1. dönem 2. sınav hazırlığı. İlerlemen yalnızca bu cihazda saklanır.</span><button class="b s" id="rst">İlerlememi sıfırla</button></div></footer>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), el=(h)=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstElementChild};
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const KEY='bilisim6-2';let S={done:{},txt:{},chk:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const done=id=>{S.done[id]=1;save();home()};
+const good=t=>`<p class="g">${t}</p>`, bad=t=>`<p class="r">${t}</p>`;
+
+const Z=['Eş zamanlı','Farklı zamanlı'],Y=['Yazılı','Sesli','Görüntülü'];
+const il=(t,z,y,w)=>({t,s:[['Zaman',Z,z],['Tür',Y,y]],w});
+const c=(t,o,w)=>({t,s:[['',o,0]],w}); // ilk seçenek doğrudur, ekranda karıştırılır
+const T=[
+{id:'video-programi',n:'Video programı',c:'var(--red)',x:'#fff',p:'Video düzenleme programının bölümlerini ve araçlarını tanı.',
+ learn:[['Medya bölümü','Videoda kullanacağın video, fotoğraf ve sesleri buraya eklersin.'],['Ön izleme ekranı','Hazırladığın videoyu burada izler, kontrol edersin.'],['Zaman çizelgesi','Görüntüleri, sesleri ve yazıları burada sıraya koyar ve düzenlersin.'],['Dışa aktarma','Biten projeyi herkesin izleyebileceği bir video dosyası yapar.'],['Kırpma ve bölme','Kırpma baştaki ve sondaki fazlalığı atar. Bölme, klibi iki parçaya ayırır.'],['Geçiş, metin, ses','Geçiş sahneleri yumuşak bağlar. Metin bilgi verir. Ses ayarı sesi açar veya kısar.'],['Hız ve döndürme','Hız, görüntüyü yavaşlatır veya hızlandırır. Döndürme, yan duran görüntüyü düzeltir.'],['Program seçimi','Cihazına uyuyor mu, ücretli mi, kullanımı kolay mı? Seçerken bunlara bak.']],
+ tip:'Yalnızca aracın adını yazma, ne işe yaradığını da ekle. Örnek: “Döndürme aracını kullanır, yan duran görüntüyü düzeltir.”',
+ acts:[
+ {k:'ekran',h:'Nereye dokunursun?',d:'Aşağıdaki ekran, sıradan bir video programına benziyor. Görevi oku ve doğru bölüme dokun.',a:[
+  ['Tabletindeki bir fotoğrafı projeye ekleyeceksin.','m','Medya bölümü, kullanacağın dosyaların durduğu yerdir.'],
+  ['Videonun şu anki hâlini izlemek istiyorsun.','p','Ön izleme ekranında videonu izler, hatalarını görürsün.'],
+  ['Üçüncü sahneyi ikinci sahnenin önüne taşıyacaksın.','t','Sahnelerin sırası zaman çizelgesinde değiştirilir.'],
+  ['Videon bitti. Öğretmenine dosya olarak göndereceksin.','e','Dışa aktarma, projeyi izlenebilir bir video dosyasına çevirir.'],
+  ['Sahneye yazı eklemek için bir araç arıyorsun.','a','Araç çubuğunda metin, makas ve döndürme gibi araçlar bulunur.'],
+  ['Müziğin videonun kaçıncı saniyesinde başladığına bakacaksın.','t','Zaman çizelgesi, her parçanın hangi saniyede başladığını gösterir.']]},
+ {k:'sec',h:'Video doktoru',d:'Her videoda bir sorun var. Sorunu çözecek aracı seç.',a:[
+  c('Selin telefonu yan tutmuş. Videodaki herkes yatık görünüyor.',['Döndürme','Geçiş','Metin ekleme','Ses ayarı'],'Döndürme aracı görüntüyü doğru yöne çevirir.'),
+  c('Kaydın sonunda Mehmet’in kamerayı kapatan parmağı görünüyor.',['Kırpma','Hız ayarı','Geçiş','Metin ekleme'],'Kırpma ile videonun sonundaki gereksiz bölüm atılır.'),
+  c('Fidanın büyümesi 5 dakika sürüyor. İzleyiciler sıkılıyor.',['Hız ayarı','Döndürme','Ses ayarı','Metin ekleme'],'Hız ayarı ile görüntü hızlandırılır, süre kısalır.'),
+  c('Deney videosunda malzemelerin ne olduğu anlaşılmıyor.',['Metin ekleme','Kırpma','Hız ayarı','Geçiş'],'Metin aracıyla malzemelerin adı ekrana yazılır.'),
+  c('Gezi videosunda fotoğraflar birden değişiyor, göz yoruyor.',['Geçiş','Döndürme','Ses ayarı','Kırpma'],'Fotoğrafların arasına konan geçiş, değişimi yumuşatır.'),
+  c('Kuş sesleri çok az duyuluyor.',['Ses ayarı','Metin ekleme','Hız ayarı','Döndürme'],'Ses ayarı ile kuş seslerinin düzeyi yükseltilir.')]},
+ {k:'sec',h:'Hangi programı seçmeli?',d:'Her öğrencinin ihtiyacı farklı. En uygun programı seç.',a:[
+  c('Buse’nin yalnızca telefonu var. Kısa bir doğum günü videosu yapacak.',['Telefonda çalışan, basit bir program','Yalnızca bilgisayarda çalışan bir program','Aylık ücretli, çok gelişmiş bir program'],'Program, elindeki cihazda çalışmalı ve işine yetecek kadar basit olmalıdır.'),
+  c('Film kulübü, bilgisayar laboratuvarında özel efektli bir kısa film yapacak. Üç ayları var.',['Çok özellikli bir bilgisayar programı','Yalnızca filtre ekleyen bir telefon uygulaması','Yalnızca fotoğraf düzenleyen bir program'],'Süreleri ve uygun bilgisayarları olduğu için gelişmiş bir program öğrenebilirler.')]}]},
+{id:'video-gelistirme',n:'Video geliştirme',c:'var(--teal)',x:'#fff',p:'Senaryoya uygun bir video hazırla ve kontrol et.',
+ learn:[['Senaryo','Videoda sırayla ne görüleceğini ve ne söyleneceğini anlatan plandır.'],['Sahne sırası','Sahneler senaryodaki sırayla gelmelidir. Sıra bozulursa konu anlaşılmaz.'],['Süre','Her sahnenin süresi ve toplam süre plana uymalıdır.'],['Görüntü ve ses uyumu','Görüntü, anlatılan konuyla ilgili olmalı; konuşma rahat duyulmalıdır.'],['Kaynak','Başkasının müziğini veya görüntüsünü kullanıyorsan iznine bak ve kaynağını yaz.'],['Son kontrol','Videoyu bitirmeden önce baştan sona izle ve ölçütlerle karşılaştır.']],
+ tip:'Bir hatayı yazarken neyin yanlış olduğunu ve nasıl düzeltileceğini ayrı ayrı söyle.',
+ acts:[
+ {k:'sirala',h:'Kurgu masası',d:'Okulun Kitap Günü için 40 saniyelik bir tanıtım videosu var ama sahneler karışmış. Senaryoya göre sırayı ve süreleri düzelt.',
+  sc:'Senaryo: Önce etkinliğin adı 5 saniye görünür. Sonra 10 saniye öğrencilerin masaları hazırlaması gösterilir. Ardından 15 saniye kitap değişimi izlenir. En sonda 10 saniye boyunca herkes etkinliğe davet edilir.',
+  a:[['Etkinliğin adı',5],['Masaları hazırlama',10],['Kitap değişimi',15],['Davet',10]],b:[[2,10],[0,5],[3,20],[1,10]]},
+ {k:'sec',h:'Önce hangisi?',d:'Bir video hazırlanırken işler belli bir sırayla yapılır.',a:[
+  c('Nil video çekmeye karar verdi. İlk önce ne yapmalı?',['Senaryo yazmalı','Geçiş eklemeli','Videoyu dışa aktarmalı'],'Önce plan yapılır. Senaryo, neyi çekeceğini gösterir.'),
+  c('Nil çekimleri bitirdi. Şimdi ne yapmalı?',['Görüntüleri programa ekleyip sıralamalı','Videoyu hemen paylaşmalı','Yeni bir konu seçmeli'],'Çekimden sonra kurgu gelir: görüntüler eklenir, sıralanır ve düzenlenir.'),
+  c('Nil’in kurgusu tamamlandı. Dışa aktarmadan önce ne yapmalı?',['Videoyu baştan sona izleyip kontrol etmeli','Bütün dosyaları silmeli','Senaryoyu baştan yazmalı'],'Son kontrolde hatalar bulunur, sonra video dışa aktarılır.')]},
+ {k:'sec',h:'Jüri sensin',d:'Öğrencilerin videoları hangi ölçüte uymuyor? Bul.',a:[
+  c('Konu “Sağlıklı Beslenme”. Anlatıcı meyvelerden söz ederken ekranda araba yarışı var.',['Görüntü konuya uygun olmalı','Süre plana uymalı','Kaynak belirtilmeli'],'Görüntü ile anlatılan konu birbirine uymuyor.'),
+  c('Öğretmen 2 dakikalık video istedi. Bora’nın videosu 6 dakika.',['Süre plana uymalı','Ses anlaşılır olmalı','Görüntü konuya uygun olmalı'],'Bora bazı sahneleri kısaltmalı veya çıkarmalıdır.'),
+  c('Derya, bir sanatçının şarkısını kullandı. Kimden aldığını yazmadı.',['Kaynak belirtilmeli','Süre plana uymalı','Yazılar okunmalı'],'Başkasının eseri için izne bakılır ve kaynak yazılır.'),
+  c('Beyaz gökyüzünün üstüne beyaz yazı yazılmış.',['Yazılar okunmalı','Kaynak belirtilmeli','Ses anlaşılır olmalı'],'Yazı ile arka planın rengi farklı olmalıdır.')]}]},
+{id:'iletisim',n:'İletişim teknolojileri',c:'var(--must)',x:'#26191c',p:'İletişimin zamanını ve türünü ayırt et.',
+ learn:[['Eş zamanlı (senkron)','İki taraf aynı anda iletişimdedir ve hemen cevap verir. Örnek: canlı ders.'],['Farklı zamanlı (asenkron)','Mesaj şimdi gönderilir, karşı taraf daha sonra görür. Örnek: forum yazısı.'],['Yazılı iletişim','Bilgi yazıyla iletilir. Örnek: blog yorumu, SMS.'],['Sesli iletişim','Yalnızca ses iletilir. Örnek: telsiz, internetten sesli görüşme.'],['Görüntülü iletişim','Ses ile birlikte görüntü de iletilir. Örnek: görüntülü toplantı.']],
+ tip:'Kendine iki soru sor. “Aynı anda mı konuşuyorlar?” zamanı, “Ne gönderiliyor: yazı, ses, görüntü?” türü bulmanı sağlar.',
+ acts:[
+ {k:'sec',h:'İki soruda iletişim',d:'Her örnek için önce zamanı, sonra türü seç.',a:[
+  il('Ayşe evden canlı derse katıldı. Kamerası açıktı, öğretmenine soru sordu.',0,2,'Aynı andalar ve birbirlerini görüyorlar.'),
+  il('Emre bir foruma soru yazdı. İki gün sonra cevap geldi.',1,0,'Cevap sonradan geldi ve bilgi yazıyla iletildi.'),
+  il('Dağcılar telsizle konuşarak yollarını buldu.',0,1,'Telsizde iki taraf aynı anda iletişimdedir. Yalnızca ses vardır.'),
+  il('Öğretmen anlatımını videoya çekti. Öğrenciler videoyu hafta sonu izledi.',1,2,'Video önceden çekildi, sonra izlendi.'),
+  il('İki arkadaş çevrim içi. Birbirlerine yazıyor ve hemen cevap alıyorlar.',0,0,'Yazılı iletişim de eş zamanlı olabilir. Önemli olan, ikisinin aynı anda orada olmasıdır.'),
+  il('Babası telesekretere konuştu. Ege kaydı okuldan gelince dinledi.',1,1,'Kayıt sonradan dinlendi ve yalnızca ses var.')]},
+ {k:'sec',h:'Doğru aracı seç',d:'Duruma en uygun iletişim aracını bul.',a:[
+  c('Grup arkadaşlarınla aynı anda hem konuşup hem ekrandaki sunuma bakacaksınız.',['Görüntülü toplantı','E-posta','Forum'],'Aynı anda konuşmak ve sunumu birlikte görmek için görüntülü toplantı uygundur.'),
+  c('Okul, bütün velilere gezi belgesini gönderecek. Veliler uygun olunca okuyacak.',['E-posta','Telefon görüşmesi','Telsiz'],'E-postaya belge eklenir ve herkes istediği zaman okur.'),
+  c('Arkadaşını bekliyorsun, yerini hemen öğrenmen gerekiyor. O yolda yürüyor.',['Telefonla aramak','Blog yazısı yazmak','Mektup göndermek'],'Hemen cevap gerektiği için eş zamanlı bir araç seçilir.')]}]},
+{id:'bilisim-etigi',n:'Bilişim etiği',c:'var(--blue)',x:'#fff',p:'Riskleri, ihlalleri ve korunma yollarını öğren.',
+ learn:[['Bilişim etiği','Teknolojiyi kullanırken doğru, dürüst ve saygılı davranmaktır.'],['Siber zorbalık','İnternette birini tekrar tekrar üzmek, korkutmak veya dışlamaktır.'],['Oltalama','Sahte mesaj veya siteyle şifre ve kişisel bilgi çalmaya çalışmaktır.'],['İzinsiz erişim','Başkasının hesabına veya cihazına izni olmadan girmektir.'],['Özel hayatın gizliliği','Birinin fotoğrafı veya bilgileri izinsiz paylaşılamaz.'],['Telif hakkı','Başkasının eserini izinsiz kullanmak veya kendininmiş gibi göstermek ihlaldir.'],['Korunma','Güçlü ve her hesapta farklı şifre kullan. Şifreni kimseyle paylaşma.'],['Sorun yaşarsan','Cevap verme, ekran görüntüsü al, engelle, bir yetişkine söyle.']],
+ tip:'Önlem yazarken ne yapılacağını açıkça söyle. “Dikkatli olmalı” yerine “Bağlantıya tıklamamalı ve öğretmenine söylemeli” yaz.',
+ acts:[
+ {k:'sec',h:'Bu hangi ihlal?',d:'Olayı oku, ihlalin adını bul.',a:[
+  c('Tuna, internette bulduğu hikâyeyi kendi yazmış gibi öğretmenine verdi.',['Telif hakkı ihlali','Siber zorbalık','Oltalama'],'Başkasının eserini kendininmiş gibi göstermek telif hakkını ihlal eder.'),
+  c('Lara, arkadaşının uyurken çekilmiş fotoğrafını ona sormadan paylaştı.',['Özel hayatın gizliliğini ihlal','Oltalama','Telif hakkı ihlali'],'Birinin fotoğrafını paylaşmadan önce izin alınmalıdır.'),
+  c('Bir site kargo şirketine benziyor. “Paketin için kart bilgini yaz” diyor. Gerçekte sahte.',['Oltalama','Siber zorbalık','Özel hayatın gizliliğini ihlal'],'Sahte siteyle bilgi çalmaya çalışmak oltalamadır.'),
+  c('Oyun grubundakiler Umut’a kötü lakaplar takıyor ve her gün onu gruptan atıyor.',['Siber zorbalık','Telif hakkı ihlali','İzinsiz erişim'],'Birini sürekli üzmek ve dışlamak siber zorbalıktır.'),
+  c('Kaan, kütüphanede açık kalan bir e-posta hesabının mesajlarını okudu.',['İzinsiz erişim','Oltalama','Telif hakkı ihlali'],'Hesap açık kalmış olsa bile başkasının hesabına bakmak izinsiz erişimdir.')]},
+ {k:'avci',h:'Sahte mesaj avcısı',d:'Bu mesajda 4 tehlike işareti var. Şüpheli satırlara dokun.',a:[
+  ['Gönderen: destek@0kul-hesap.example',1,'Adreste “o” yerine sıfır var. Sahte adresler gerçeğine benzetilir.'],
+  ['Merhaba,',0,'Selamlama tek başına tehlike işareti değildir.'],
+  ['Hesabın 1 saat içinde silinecek!',1,'Acele ettirip korkutmak, düşünmeni engellemek içindir.'],
+  ['Hesabını kurtarmak için buraya tıkla: 0kul-hesap.example/giris',1,'Tanımadığın bağlantıya tıklama. Siteye adresini kendin yazarak gir.'],
+  ['Kullanıcı adını ve şifreni bu mesaja cevap olarak yaz.',1,'Gerçek kurumlar senden mesajla şifre istemez.'],
+  ['İyi günler.',0,'Bu satır tek başına tehlike işareti değildir.']]},
+ {k:'atolye',h:'Şifre atölyesi',d:'Seçeneklere dokunarak güçlü bir şifrenin tarifini oluştur. Buraya gerçek şifreni yazmana gerek yok.',a:[
+  ['En az 12 karakter',3],['Büyük ve küçük harf',2],['Rakam ve sembol',2],['Yalnız bu hesapta kullanılıyor',3],['Doğum tarihim var',-4],['Arkadaşım da biliyor',-5]]},
+ {k:'sec',h:'Sen olsan ne yapardın?',d:'En güvenli davranışı seç.',a:[
+  c('Okul bilgisayarında e-postana girdin. Zil çaldı, çıkman gerekiyor.',['Hesaptan çıkış yaparım','Ekranı kapatırım','Olduğu gibi bırakırım'],'Ortak bilgisayarda oturumu kapatmazsan sonraki kişi hesabına girebilir.'),
+  c('Bir oyun uygulaması rehberine ve konumuna erişmek istiyor.',['İzin vermem, bir yetişkine sorarım','Hemen izin veririm','Arkadaşımın telefonuna kurarım'],'Oyunun bu bilgilere ihtiyacı yoktur. Kişisel verilerini koru.'),
+  c('Bir arkadaşın, hakkında yalan yazılar paylaşıldığını söyledi.',['Yazıların görüntüsünü alıp bir yetişkine söylemesini öneririm','Yazıları ben de paylaşırım','Kötü sözlerle cevap veririm'],'Kanıt saklamak ve yetişkinden yardım istemek en güvenli yoldur.')]}]}];
+
+const TEST=[
+ [0,c('Can, sesli anlatımını videoya ekledi. Anlatımın başlayacağı saniyeyi nerede ayarlar?',['Zaman çizelgesinde','Ön izleme ekranında','Dışa aktarma bölümünde'],'')],
+ [0,c('Röportajın ortasında 20 saniyelik bir sessizlik var. Ece bu bölümü nasıl çıkarır?',['Klibi böler ve sessiz parçayı siler','Geçiş ekler','Görüntüyü döndürür'],'')],
+ [0,c('Proje dosyan arkadaşının bilgisayarında açılmıyor. Ne yapmalıydın?',['Videoyu dışa aktarmalıydım','Medya bölümünü silmeliydim','Yazıları büyütmeliydim'],'')],
+ [1,c('Senaryoda “Önce soru sorulur, sonra cevap verilir” yazıyor. Videoda cevap önce geliyor. Hata nedir?',['Sahne sırası yanlış','Toplam süre kısa','Kaynak yazılmamış'],'')],
+ [1,c('Planda 30 saniyelik video var. Sahneler 10, 15 ve 15 saniye. Ne yapılmalı?',['Toplamdan 10 saniye kısaltılmalı','10 saniye daha eklenmeli','Değişiklik gerekmez'],'')],
+ [1,c('Hayvan sevgisi videosunun son sahnesine en uygun mesaj hangisi?',['Sokaktaki dostlarımıza bir kap su bırakalım!','Bu videoyu ben çektim.','Yarın hava güneşli olacak.'],'')],
+ [2,c('Hangisi farklı zamanlı iletişimdir?',['Blog yazısına ertesi gün yorum yapmak','Canlı yayında soru sormak','Telsizle konuşmak'],'')],
+ [2,c('İnternet üzerinden, kamera kapalı ve aynı anda konuşan iki kişi nasıl iletişim kuruyor?',['Eş zamanlı, sesli','Farklı zamanlı, sesli','Eş zamanlı, görüntülü'],'')],
+ [2,c('Doktor, hastasını kamerayla canlı muayene ediyor. Bu hangi iletişimdir?',['Eş zamanlı, görüntülü','Farklı zamanlı, yazılı','Eş zamanlı, sesli'],'')],
+ [3,c('Bir öğrenci, arkadaşının çizimini kendi adıyla yarışmaya gönderdi. Bu hangi ihlaldir?',['Telif hakkı ihlali','Oltalama','Siber zorbalık'],'')],
+ [3,c('Aynı şifreyi dört hesapta kullanmanın tehlikesi nedir?',['Biri öğrenilirse hepsine girilebilir','İnternet yavaşlar','Bilgisayarın ekranı kararır'],'')],
+ [3,c('Tanımadığın biri oyunda ev adresini soruyor. Ne yaparsın?',['Söylemem, engeller ve bir yetişkine anlatırım','Yalnızca mahallemi söylerim','Onun adresini sorarım'],'')]];
+const W=[
+ [0,'Yaz tatilinde çektiğin bir videoda görüntü çok karanlık ve sonunda 8 saniye boyunca yalnızca cebin görünüyor. Hangi araçları kullanırsın, bu araçlarla ne yaparsın?','Parlaklık ayarıyla görüntüyü aydınlatırım. Kırpma aracıyla sondaki 8 saniyeyi çıkarırım.',['İki aracın adını yazdım.','Her aracın ne yapacağını yazdım.']],
+ [1,'“Enerji Tasarrufu” konulu bir videonun açılış sahnesini tasarla. Ekranda ne görünür, hangi söz veya yazı yer alır?','Ekranda boş bir odada açık kalmış lambalar görünür. “Bu lambalar kimin için yanıyor?” yazısı çıkar.',['Görüntüyü açıkça anlattım.','Konuya uygun bir söz veya yazı ekledim.']],
+ [2,'Bir eş zamanlı, bir de farklı zamanlı iletişim örneği ver. Her birinin türünü ve nedenini yaz.','Canlı ders eş zamanlı ve görüntülüdür, çünkü herkes aynı anda oradadır. Forum farklı zamanlı ve yazılıdır, çünkü cevaplar sonradan gelir.',['İki farklı örnek verdim.','Türlerini yazdım: yazılı, sesli veya görüntülü.','Nedenini açıkladım.']],
+ [3,'Kuzenin, sınıf arkadaşının telefon numarasını izinsiz bir siteye yazdı. Buradaki yanlış nedir? Şimdi ne yapılmalı?','Kişisel bilgi izinsiz paylaşılmıştır, bu özel hayatın gizliliğini ihlal eder. Numara siteden silinmeli, arkadaşına ve bir yetişkine haber verilmelidir.',['İhlalin ne olduğunu yazdım.','Yapılacak en az iki şey yazdım.']]];
+
+function sec(box,id,items,opt={}){ // soruları tek tek sorar
+ let i=0,first=0;const hits=[0,0,0,0];
+ const show=()=>{
+  if(i>=items.length){ if(opt.end)return opt.end(hits);done(id);
+   box.innerHTML=`<p class="q">${first===items.length?'Hepsini ilk denemede bildin!':`${items.length} sorudan ${first} tanesini ilk denemede bildin.`}</p><p>${first===items.length?'Bu alıştırmayı bir arkadaşına anlatmayı dene.':'Tekrar yaparsan takıldıkların aklında kalır.'}</p><button class="b" style="margin-top:14px">Yeniden yap</button>`;$('button',box).onclick=()=>{i=first=0;show()};return}
+  const it=items[i];let st=0,miss=false;
+  box.innerHTML=`<p class="cnt">${i+1} / ${items.length}</p><p class="q" tabindex="-1">${it.t}</p><div class="st"></div><div class="fb" aria-live="polite"></div>`;
+  const fb=$('.fb',box);
+  const nextB=h=>{fb.innerHTML=h;const b=el(`<button class="b">${i+1<items.length?'Sonraki':'Bitir'}</button>`);b.onclick=()=>{i++;show();$('.q',box)?.focus({preventScroll:true})};fb.append(b)};
+  const step=()=>{const [lab,ops,ok]=it.s[st];const w=el(`<div>${lab?`<p class="sl">${lab}</p>`:''}<div class="ops"></div></div>`);
+   const order=it.s.length>1?ops.map((_,n)=>n):mix(ops.map((_,n)=>n));
+   order.forEach(n=>{const b=el(`<button class="op">${ops[n]}</button>`);b.onclick=()=>{
+     if(opt.test){$('.ops',w).querySelectorAll('button').forEach(x=>{x.disabled=true});b.classList.add('sel');if(n===ok)hits[opt.topic[i]]++;nextB('');return}
+     if(n===ok){b.classList.add('ok');$('.ops',w).querySelectorAll('button').forEach(x=>x.disabled=true);fb.innerHTML='';st++;if(st<it.s.length)step();else{if(!miss)first++;nextB(good('Doğru. '+it.w))}}
+     else{miss=true;b.classList.add('no');b.disabled=true;fb.innerHTML=bad('Bu değil. Soruyu bir kez daha oku ve yeniden dene.')}};$('.ops',w).append(b)});
+   $('.st',box).append(w)};
+  step()};
+ show()}
+
+const ICON={a:'<svg viewBox="0 0 40 170"><g fill="none" stroke="#fff" stroke-width="3"><path d="M10 14h20M20 14v22"/><circle cx="13" cy="76" r="5"/><circle cx="27" cy="76" r="5"/><path d="M15 71l11-18M25 71L14 53"/><path d="M30 112a11 11 0 1 0 1 9M31 104v9h-9"/></g></svg>',
+p:'<svg viewBox="0 0 300 170"><rect width="300" height="140" fill="#ffd9a8"/><circle cx="222" cy="46" r="20" fill="#e8593f"/><path d="M0 140q60-70 130-20t170-10v30z" fill="#b5562e"/><path d="M70 112l16-46 16 46z" fill="#fff"/><path d="M86 66v-14l16 6z" fill="#d23a22"/><path d="M143 148v18l15-9z" fill="#fff"/></svg>',
+m:'<svg viewBox="0 0 200 170"><rect x="6" y="6" width="90" height="62" rx="5" fill="#ffd9a8"/><path d="M6 60l30-26 26 22 34-16v28H6z" fill="#b5562e"/><rect x="104" y="6" width="90" height="62" rx="5" fill="#9fd6ea"/><circle cx="150" cy="36" r="15" fill="#fff"/><rect x="6" y="76" width="90" height="62" rx="5" fill="#7fcdbf"/><path d="M44 122V92l22-5v30" stroke="#26191c" stroke-width="5" fill="none"/><circle cx="38" cy="122" r="7" fill="#26191c"/><circle cx="60" cy="117" r="7" fill="#26191c"/><rect x="104" y="76" width="90" height="62" rx="5" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 6"/><path d="M149 94v26M136 107h26" stroke="#fff" stroke-width="5"/></svg>',
+t:'<svg viewBox="0 0 560 96" preserveAspectRatio="none"><g stroke="#cbb7b9" stroke-width="2"><path d="M10 4v10M100 4v10M190 4v10M280 4v10M370 4v10M460 4v10M550 4v10"/></g><rect x="10" y="20" width="160" height="32" rx="4" fill="#ffd9a8"/><rect x="174" y="20" width="120" height="32" rx="4" fill="#9fd6ea"/><rect x="298" y="20" width="200" height="32" rx="4" fill="#7fcdbf"/><rect x="60" y="60" width="380" height="26" rx="4" fill="#f4bd3a"/><path d="M230 4v88" stroke="#ff7b66" stroke-width="3"/></svg>',
+e:'<svg viewBox="0 0 120 26" style="height:26px"><path d="M60 18V4M53 10l7-7 7 7M44 14v9h32v-9" stroke="#fff" stroke-width="3" fill="none"/></svg>'};
+const NAME={a:'Araç çubuğu',p:'Ön izleme ekranı',m:'Medya bölümü',t:'Zaman çizelgesi',e:'Dışa aktarma'};
+const K={
+ sec:(b,id,A)=>sec(b,id,A.a),
+ ekran(b,id,A){let i=0;
+  b.innerHTML=`<p class="cnt"></p><p class="q"></p><div class="ed"><button data-k="e" aria-label="Yukarı ok simgeli düğme" style="grid-column:1/-1;justify-self:start;width:120px;background:var(--blue)">${ICON.e}</button><button data-k="a" aria-label="Soldaki simgeler">${ICON.a}</button><button data-k="p" aria-label="Oynat düğmeli büyük görüntü">${ICON.p}</button><button data-k="m" aria-label="Küçük resimler ve artı işareti">${ICON.m}</button><button data-k="t" aria-label="Alttaki renkli şeritler" style="grid-column:1/-1;height:104px">${ICON.t}</button></div><div class="fb" aria-live="polite"></div>`;
+  const fb=$('.fb',b),bs=b.querySelectorAll('.ed button');let lock;
+  const show=()=>{lock=false;bs.forEach(x=>x.className='');fb.innerHTML='';$('.cnt',b).textContent=`${i+1} / ${A.a.length}`;$('.q',b).textContent=A.a[i][0]};
+  bs.forEach(x=>x.onclick=()=>{if(lock)return;const [,k,w]=A.a[i];if(x.dataset.k!==k){x.className='no';fb.innerHTML=bad(`Burası ${NAME[x.dataset.k].toLocaleLowerCase('tr')}. Başka bir bölümü dene.`);return}
+   lock=true;bs.forEach(y=>y.className='');x.className='ok';const last=i+1===A.a.length;fb.innerHTML=good(w)+`<button class="b">${last?'Yeniden yap':'Sonraki'}</button>`;if(last)done(id);$('button',fb).onclick=()=>{i=last?0:i+1;show()}});show()},
+ sirala(b,id,A){let L=A.b.map(x=>[...x]);
+  b.innerHTML=`<p class="tip" style="margin:0 0 16px">${A.sc}</p><div class="l"></div><div class="bar" aria-hidden="true"></div><p class="sl tt"></p><div class="row" style="margin-top:12px"><button class="b ck">Kontrol et</button><button class="b s rs">Baştan başla</button></div><div class="fb" aria-live="polite"></div>`;
+  const draw=(f)=>{const l=$('.l',b);l.innerHTML=L.map(([n,s],i)=>`<div class="sc"><b>${i+1}. ${A.a[n][0]}</b><div class="row"><button class="b s" data-u="${i}" aria-label="${A.a[n][0]} sahnesini yukarı taşı" ${i?'':'disabled'}>↑</button><button class="b s" data-d="${i}" aria-label="${A.a[n][0]} sahnesini aşağı taşı" ${i<L.length-1?'':'disabled'}>↓</button></div><div class="row"><button class="b s" data-m="${i}" aria-label="5 saniye kısalt" ${s>5?'':'disabled'}>−</button><span>${s} sn</span><button class="b s" data-p="${i}" aria-label="5 saniye uzat" ${s<30?'':'disabled'}>+</button></div></div>`).join('');
+   $('.bar',b).innerHTML=L.map(([n,s],i)=>`<i style="flex:${s}">${i+1}</i>`).join('');$('.tt',b).textContent=`Toplam: ${L.reduce((a,x)=>a+x[1],0)} saniye`;if(f)$(f,l)?.focus()};
+  b.onclick=e=>{const x=e.target.closest('button');if(!x)return;const d=x.dataset,fb=$('.fb',b);let f;
+   if(d.u){const i=+d.u;[L[i-1],L[i]]=[L[i],L[i-1]];f=`[data-u="${i-1}"]`}else if(d.d){const i=+d.d;[L[i+1],L[i]]=[L[i],L[i+1]];f=`[data-d="${i+1}"]`}else if(d.m){L[d.m][1]-=5;f=`[data-m="${d.m}"]`}else if(d.p){L[d.p][1]+=5;f=`[data-p="${d.p}"]`}
+   else if(x.matches('.rs'))L=A.b.map(y=>[...y]);
+   else{const so=L.every(([n],i)=>n===i),sd=L.filter(([n,s])=>s!==A.a[n][1]).length;if(so&&!sd){fb.innerHTML=good('Video senaryoya tam uyuyor. Sıra doğru, toplam süre 40 saniye.');done(id)}else fb.innerHTML=bad((so?'Sahne sırası doğru. ':'Sahne sırası senaryoya uymuyor. ')+(sd?`${sd} sahnenin süresi yanlış.`:'Süreler doğru.'));return}
+   fb.innerHTML='';draw(f)};draw()},
+ avci(b,id,A){const N=A.a.filter(x=>x[1]).length;let n=0;b.innerHTML=`<div class="msg"></div><p class="cnt">0 / ${N} işaret bulundu</p><div class="fb" aria-live="polite"></div>`;
+  A.a.forEach(([t,s,w])=>{const x=el(`<button class="op">${t}</button>`);x.onclick=()=>{x.disabled=true;const fb=$('.fb',b);if(s){n++;x.classList.add('ok');fb.innerHTML=good(w)}else{x.style.opacity=.6;fb.innerHTML=bad(w)}$('.cnt',b).textContent=`${n} / ${N} işaret bulundu`;if(s&&n===N){fb.innerHTML=good(w+' Bütün işaretleri buldun. Böyle bir mesaj gelirse cevap verme ve bir yetişkine göster.');done(id)}};$('.msg',b).append(x)})},
+ atolye(b,id,A){const on=new Set;b.innerHTML=`<div class="ops"></div><div class="sw"><i style="width:0"></i></div><p class="sl" aria-live="polite">Henüz seçim yapmadın.</p>`;
+  A.a.forEach(([t,p],i)=>{const x=el(`<button class="op" aria-pressed="false">${t}</button>`);x.onclick=()=>{on.has(i)?on.delete(i):on.add(i);const a=on.has(i);x.classList.toggle('sel',a);x.setAttribute('aria-pressed',a);
+   const v=Math.max(0,[...on].reduce((s,j)=>s+A.a[j][1],0)),risk=on.has(4)||on.has(5),bar=$('.sw i',b);bar.style.width=v*10+'%';bar.style.background=v>=8&&!risk?'var(--ok)':v>=5?'var(--must)':'var(--no)';
+   $('.sl',b).textContent=on.has(5)?'Başkasının bildiği şifre güvenli değildir. Hemen değiştir.':on.has(4)?'Doğum tarihi kolay tahmin edilir. Bunu çıkar.':v===10?'Çok güçlü! Bu tarife uyan bir şifre çok zor kırılır.':v>=5?'Fena değil ama hâlâ eksik var.':'Zayıf. Kolayca tahmin edilebilir.';if(v===10&&!risk)done(id)};$('.ops',b).append(x)})}
+};
+const tv=$('#v-topic'),nav=$('#nav');
+function home(){let D=0,N=0;$('#clips').innerHTML=T.map((t,i)=>{const n=t.acts.length,d=t.acts.filter((_,j)=>S.done[t.id+j]).length;D+=d;N+=n;return `<a class="clip ${i===2?'must':''}" style="--c:${t.c}" href="#${t.id}"><b>${t.n}</b><span><small>${d} / ${n} alıştırma</small><i><u style="width:${d/n*100}%"></u></i></span></a>`}).join('');$('#tot').textContent=`${D} / ${N} tamamlandı`}
+function topic(i){const t=T[i];tv.style.setProperty('--t',t.c);tv.style.setProperty('--tt',t.x);
+ tv.innerHTML=`<div class="band top"><div class="in"><h1>${t.n}</h1><p>${t.p}</p></div></div><div class="band"><div class="in"><h2>Önce öğren</h2><dl class="learn">${t.learn.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl><p class="tip"><b>Yazılıda işine yarar:</b> ${t.tip}</p></div></div>`;
+ t.acts.forEach((A,j)=>{const s=el(`<section class="band act"><div class="in"><h2>${A.h}</h2><p>${A.d}</p><div class="box"></div></div></section>`);tv.append(s);K[A.k]($('.box',s),t.id+j,A)});
+ const n=T[i+1];tv.append(el(`<div class="band"><div class="in nx"><a href="#basla">Konulara dön</a><a href="#${n?n.id:'kendini-dene'}">${n?'Sıradaki konu: '+n.n:'Şimdi kendini dene'}</a></div></div>`))}
+function test(){tv.style.setProperty('--t','#26191c');tv.style.setProperty('--tt','#fff');
+ tv.innerHTML=`<div class="band top"><div class="in"><h1>Kendini dene</h1><p>Sonucunu yalnızca sen görürsün. Amaç puan almak değil, eksiğini bulmak.</p></div></div><section class="band act"><div class="in"><h2>12 soruda eksiğini bul</h2><p>Doğru cevapları en sonda göreceksin. Notlarına bakmadan çöz.</p><div class="box tb"></div></div></section><section class="band act"><div class="in"><h2>Yazılı provası</h2><p>Sınavdaki sorular açık uçlu. Önce kendi cevabını yaz, sonra örnek cevapla karşılaştır.</p><div class="wr" style="display:grid;gap:18px"></div></div></section>`;
+ const tb=$('.tb',tv),go=()=>{const Q=mix(TEST);sec(tb,'test',Q.map(x=>x[1]),{test:1,topic:Q.map(x=>x[0]),end:h=>{const sum=h.reduce((a,b)=>a+b);
+  tb.innerHTML=`<p class="q">12 sorudan ${sum} doğru</p><p>${sum===12?'Dört konuda da hazırsın. Şimdi yazılı provasını yap.':'Çubuğu dolmayan konulara dönüp alıştırmaları yeniden yap.'}</p><div class="res">${T.map((t,i)=>`<div><span>${t.n}</span><i><u style="width:${h[i]/3*100}%"></u></i>${h[i]<3?`<a href="#${t.id}">Tekrar çalış (${h[i]} / 3)</a>`:'<span>Hazır (3 / 3)</span>'}</div>`).join('')}</div><details><summary class="sl" style="cursor:pointer;min-height:44px">Doğru cevapları göster</summary><ol>${Q.map(x=>`<li style="margin-bottom:10px">${x[1].t}<br><b>${x[1].s[0][1][0]}</b></li>`).join('')}</ol></details><button class="b">Yeniden çöz</button>`;$('button',tb).onclick=go}})};go();
+ W.forEach(([t,q,a,ck],i)=>{const x=el(`<div class="box"><p class="cnt">${T[t].n}</p><p class="q"><label for="w${i}">${q}</label></p><textarea id="w${i}" placeholder="Cevabını buraya yaz"></textarea><button class="b">Örnek cevabı göster</button><div class="smp" hidden><p><b>Örnek cevap:</b> ${a}</p><p class="sl">Kendi cevabını kontrol et:</p>${ck.map((k,j)=>`<label><input type="checkbox" id="k${i}-${j}">${k}</label>`).join('')}<p class="cnt">Cevabın aynı sözcüklerle yazılmak zorunda değil, anlamı doğru olmalı.</p></div></div>`);
+  const ta=$('textarea',x),b=$('.b',x);ta.value=S.txt[i]||'';const u=()=>{b.disabled=ta.value.trim().length<15;b.textContent=b.disabled?'Önce cevabını yaz':'Örnek cevabı göster'};u();ta.oninput=()=>{S.txt[i]=ta.value;save();u()};b.onclick=()=>{$('.smp',x).hidden=false;b.hidden=true};
+  x.querySelectorAll('input').forEach(c=>{c.checked=!!S.chk[c.id];c.onchange=()=>{S.chk[c.id]=c.checked;save()}});$('.wr',tv).append(x)})}
+function route(){const h=location.hash.slice(1),i=T.findIndex(t=>t.id===h),dn=h==='kendini-dene';
+ $('#v-home').hidden=i>=0||dn;tv.hidden=!(i>=0||dn);if(i>=0)topic(i);else if(dn)test();else{tv.innerHTML='';home()}
+ nav.querySelectorAll('a').forEach(a=>{const on=a.hash==='#'+(i>=0||dn?h:'basla');if(on){a.setAttribute('aria-current','page');nav.scrollLeft=a.offsetLeft-60}else a.removeAttribute('aria-current')});scrollTo(0,0)}
+addEventListener('hashchange',route);
+let arm;$('#rst').onclick=e=>{const b=e.target;if(!arm){arm=setTimeout(()=>{arm=0;b.textContent='İlerlememi sıfırla'},4000);b.textContent='Emin misin? Tekrar dokun';return}clearTimeout(arm);arm=0;S={done:{},txt:{},chk:{}};save();b.textContent='İlerlememi sıfırla';route()};
+{const n=new Date,d=Math.round((new Date(2027,0,6)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);if(d>=0)$('#day').textContent=d===0?'Sınav bugün. Başarılar!':`Sınava ${d} gün var: 6 Ocak Çarşamba`}
+home();route();
+}
+</script></body></html>
